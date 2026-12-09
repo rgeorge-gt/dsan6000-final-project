@@ -1,0 +1,175 @@
+weapon_key,weapon_name,main_key,main_name,sub_key,sub_name,special_key,special_name,source_url
+52gal,.52 Gal,52gal,.52 Gal,splashshield,Splash Wall,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+52gal_deco,.52 Gal Deco,52gal,.52 Gal,curlingbomb,Curling Bomb,suminagasheet,Splattercolor Screen,https://stat.ink/api/v3/weapon
+96gal,.96 Gal,96gal,.96 Gal,sprinkler,Sprinkler,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+96gal_deco,.96 Gal Deco,96gal,.96 Gal,splashshield,Splash Wall,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+96gal_sou,Clawz .96 Gal,96gal,.96 Gal,linemarker,Angle Shooter,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+bold,Sploosh-o-matic,bold,Sploosh-o-matic,curlingbomb,Curling Bomb,ultrahanko,Ultra Stamp,https://stat.ink/api/v3/weapon
+bold_neo,Neo Sploosh-o-matic,bold,Sploosh-o-matic,jumpbeacon,Squid Beakon,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+bottlegeyser,Squeezer,bottlegeyser,Squeezer,splashshield,Splash Wall,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+bottlegeyser_foil,Foil Squeezer,bottlegeyser,Squeezer,robotbomb,Autobomb,suminagasheet,Splattercolor Screen,https://stat.ink/api/v3/weapon
+heroshooter_replica,Hero Shot Replica,sshooter,Splattershot,kyubanbomb,Suction Bomb,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+jetsweeper,Jet Squelcher,jetsweeper,Jet Squelcher,linemarker,Angle Shooter,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+jetsweeper_cobr,Jet Squelcher COB-R,jetsweeper,Jet Squelcher,quickbomb,Burst Bomb,ultra_chakuchi,Triple Splashdown,https://stat.ink/api/v3/weapon
+jetsweeper_custom,Custom Jet Squelcher,jetsweeper,Jet Squelcher,poisonmist,Toxic Mist,amefurashi,Ink Storm,https://stat.ink/api/v3/weapon
+momiji,Custom Splattershot Jr.,wakaba,Splattershot Jr.,torpedo,Torpedo,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+nzap85,N-ZAP '85,nzap85,N-ZAP '85,kyubanbomb,Suction Bomb,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+nzap89,N-ZAP '89,nzap85,N-ZAP '85,robotbomb,Autobomb,decoy,Super Chump,https://stat.ink/api/v3/weapon
+octoshooter_replica,Octo Shot Replica,sshooter,Splattershot,splashbomb,Splat Bomb,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+order_shooter_replica,Order Shot Replica,sshooter,Splattershot,kyubanbomb,Suction Bomb,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+petshooter_replica,Plastic-Bottle Shot Replica,sshooter,Splattershot,splashbomb,Splat Bomb,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+prime,Splattershot Pro,prime,Splattershot Pro,linemarker,Angle Shooter,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+prime_collabo,Forge Splattershot Pro,prime,Splattershot Pro,kyubanbomb,Suction Bomb,nicedama,Booyah Bomb,https://stat.ink/api/v3/weapon
+prime_frzn,Splattershot Pro FRZ-N,prime,Splattershot Pro,splashbomb,Splat Bomb,missile,Tenta Missiles,https://stat.ink/api/v3/weapon
+promodeler_mg,Aerospray MG,promodeler_mg,Aerospray MG,tansanbomb,Fizzy Bomb,sameride,Reefslider,https://stat.ink/api/v3/weapon
+promodeler_rg,Aerospray RG,promodeler_mg,Aerospray MG,sprinkler,Sprinkler,nicedama,Booyah Bomb,https://stat.ink/api/v3/weapon
+promodeler_sai,Colorz Aerospray,promodeler_mg,Aerospray MG,quickbomb,Burst Bomb,suminagasheet,Splattercolor Screen,https://stat.ink/api/v3/weapon
+sharp,Splash-o-matic,sharp,Splash-o-matic,quickbomb,Burst Bomb,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+sharp_geck,Splash-o-matic GCK-O,sharp,Splash-o-matic,poisonmist,Toxic Mist,amefurashi,Ink Storm,https://stat.ink/api/v3/weapon
+sharp_neo,Neo Splash-o-matic,sharp,Splash-o-matic,kyubanbomb,Suction Bomb,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+spaceshooter,Splattershot Nova,spaceshooter,Splattershot Nova,pointsensor,Point Sensor,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+spaceshooter_collabo,Annaki Splattershot Nova,spaceshooter,Splattershot Nova,trap,Ink Mine,jetpack,Inkjet,https://stat.ink/api/v3/weapon
+sshooter,Splattershot,sshooter,Splattershot,kyubanbomb,Suction Bomb,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+sshooter_collabo,Tentatek Splattershot,sshooter,Splattershot,splashbomb,Splat Bomb,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+sshooter_kou,Glamorz Splattershot,sshooter,Splattershot,quickbomb,Burst Bomb,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+wakaba,Splattershot Jr.,wakaba,Splattershot Jr.,splashbomb,Splat Bomb,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+clashblaster,Clash Blaster,clashblaster,Clash Blaster,splashbomb,Splat Bomb,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+clashblaster_neo,Clash Blaster Neo,clashblaster,Clash Blaster,curlingbomb,Curling Bomb,decoy,Super Chump,https://stat.ink/api/v3/weapon
+hotblaster,Blaster,hotblaster,Blaster,robotbomb,Autobomb,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+hotblaster_custom,Custom Blaster,hotblaster,Blaster,pointsensor,Point Sensor,ultra_chakuchi,Triple Splashdown,https://stat.ink/api/v3/weapon
+hotblaster_en,Gleamz Blaster,hotblaster,Blaster,jumpbeacon,Squid Beakon,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+longblaster,Range Blaster,longblaster,Range Blaster,kyubanbomb,Suction Bomb,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+longblaster_custom,Custom Range Blaster,longblaster,Range Blaster,splashbomb,Splat Bomb,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+nova,Luna Blaster,nova,Luna Blaster,splashbomb,Splat Bomb,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+nova_neo,Luna Blaster Neo,nova,Luna Blaster,tansanbomb,Fizzy Bomb,ultrahanko,Ultra Stamp,https://stat.ink/api/v3/weapon
+order_blaster_replica,Order Blaster Replica,nova,Luna Blaster,splashbomb,Splat Bomb,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+rapid,Rapid Blaster,rapid,Rapid Blaster,trap,Ink Mine,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+rapid_deco,Rapid Blaster Deco,rapid,Rapid Blaster,torpedo,Torpedo,jetpack,Inkjet,https://stat.ink/api/v3/weapon
+rapid_elite,Rapid Blaster Pro,rapid_elite,Rapid Blaster Pro,poisonmist,Toxic Mist,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+rapid_elite_deco,Rapid Blaster Pro Deco,rapid_elite,Rapid Blaster Pro,linemarker,Angle Shooter,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+rapid_elite_wntr,Rapid Blaster Pro WNT-R,rapid_elite,Rapid Blaster Pro,kyubanbomb,Suction Bomb,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+sblast91,S-BLAST '91,sblast92,S-BLAST '92,quickbomb,Burst Bomb,nicedama,Booyah Bomb,https://stat.ink/api/v3/weapon
+sblast92,S-BLAST '92,sblast92,S-BLAST '92,sprinkler,Sprinkler,sameride,Reefslider,https://stat.ink/api/v3/weapon
+h3reelgun,H-3 Nozzlenose,h3reelgun,H-3 Nozzlenose,pointsensor,Point Sensor,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+h3reelgun_d,H-3 Nozzlenose D,h3reelgun,H-3 Nozzlenose,splashshield,Splash Wall,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+h3reelgun_snak,H-3 Nozzlenose VIP-R,h3reelgun,H-3 Nozzlenose,kyubanbomb,Suction Bomb,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+l3reelgun,L-3 Nozzlenose,l3reelgun,L-3 Nozzlenose,curlingbomb,Curling Bomb,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+l3reelgun_d,L-3 Nozzlenose D,l3reelgun,L-3 Nozzlenose,quickbomb,Burst Bomb,ultrahanko,Ultra Stamp,https://stat.ink/api/v3/weapon
+l3reelgun_haku,Glitterz L-3 Nozzlenose,l3reelgun,L-3 Nozzlenose,splashbomb,Splat Bomb,jetpack,Inkjet,https://stat.ink/api/v3/weapon
+dualsweeper,Dualie Squelchers,dualsweeper,Dualie Squelchers,splashbomb,Splat Bomb,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+dualsweeper_custom,Custom Dualie Squelchers,dualsweeper,Dualie Squelchers,jumpbeacon,Squid Beakon,decoy,Super Chump,https://stat.ink/api/v3/weapon
+dualsweeper_tei,Hoofz Dualie Squelchers,dualsweeper,Dualie Squelchers,pointsensor,Point Sensor,suminagasheet,Splattercolor Screen,https://stat.ink/api/v3/weapon
+gaen_ff,Douser Dualies FF,gaen_ff,Douser Dualies FF,trap,Ink Mine,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+gaen_ff_custom,Custom Douser Dualies FF,gaen_ff,Douser Dualies FF,quickbomb,Burst Bomb,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+kelvin525,Glooga Dualies,kelvin525,Glooga Dualies,splashshield,Splash Wall,nicedama,Booyah Bomb,https://stat.ink/api/v3/weapon
+kelvin525_deco,Glooga Dualies Deco,kelvin525,Glooga Dualies,pointsensor,Point Sensor,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+maneuver,Splat Dualies,maneuver,Splat Dualies,kyubanbomb,Suction Bomb,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+maneuver_collabo,Enperry Splat Dualies,maneuver,Splat Dualies,curlingbomb,Curling Bomb,ultra_chakuchi,Triple Splashdown,https://stat.ink/api/v3/weapon
+maneuver_you,Twinklez Splat Dualies,maneuver,Splat Dualies,tansanbomb,Fizzy Bomb,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+order_maneuver_replica,Order Dualie Replicas,maneuver,Splat Dualies,kyubanbomb,Suction Bomb,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+quadhopper_black,Dark Tetra Dualies,quadhopper_black,Dark Tetra Dualies,robotbomb,Autobomb,sameride,Reefslider,https://stat.ink/api/v3/weapon
+quadhopper_white,Light Tetra Dualies,quadhopper_black,Dark Tetra Dualies,sprinkler,Sprinkler,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+sputtery,Dapple Dualies,sputtery,Dapple Dualies,jumpbeacon,Squid Beakon,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+sputtery_hue,Dapple Dualies Nouveau,sputtery,Dapple Dualies,torpedo,Torpedo,sameride,Reefslider,https://stat.ink/api/v3/weapon
+sputtery_owl,Dapple Dualies NOC-T,sputtery,Dapple Dualies,splashbomb,Splat Bomb,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+carbon,Carbon Roller,carbon,Carbon Roller,robotbomb,Autobomb,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+carbon_angl,Carbon Roller ANG-L,carbon,Carbon Roller,tansanbomb,Fizzy Bomb,decoy,Super Chump,https://stat.ink/api/v3/weapon
+carbon_deco,Carbon Roller Deco,carbon,Carbon Roller,quickbomb,Burst Bomb,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+dynamo,Dynamo Roller,dynamo,Dynamo Roller,sprinkler,Sprinkler,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+dynamo_mei,Starz Dynamo Roller,dynamo,Dynamo Roller,pointsensor,Point Sensor,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+dynamo_tesla,Gold Dynamo Roller,dynamo,Dynamo Roller,splashbomb,Splat Bomb,decoy,Super Chump,https://stat.ink/api/v3/weapon
+order_roller_replica,Order Roller Replica,splatroller,Splat Roller,curlingbomb,Curling Bomb,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+splatroller,Splat Roller,splatroller,Splat Roller,curlingbomb,Curling Bomb,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+splatroller_collabo,Krak-On Splat Roller,splatroller,Splat Roller,jumpbeacon,Squid Beakon,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+variableroller,Flingza Roller,variableroller,Flingza Roller,trap,Ink Mine,missile,Tenta Missiles,https://stat.ink/api/v3/weapon
+variableroller_foil,Foil Flingza Roller,variableroller,Flingza Roller,kyubanbomb,Suction Bomb,suminagasheet,Splattercolor Screen,https://stat.ink/api/v3/weapon
+wideroller,Big Swig Roller,wideroller,Big Swig Roller,splashshield,Splash Wall,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+wideroller_collabo,Big Swig Roller Express,wideroller,Big Swig Roller,linemarker,Angle Shooter,amefurashi,Ink Storm,https://stat.ink/api/v3/weapon
+wideroller_waku,Planetz Big Swig Roller,wideroller,Big Swig Roller,torpedo,Torpedo,ultra_chakuchi,Triple Splashdown,https://stat.ink/api/v3/weapon
+fincent,Painbrush,fincent,Painbrush,curlingbomb,Curling Bomb,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+fincent_brnz,Painbrush BRN-Z,fincent,Painbrush,splashshield,Splash Wall,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+fincent_hue,Painbrush Nouveau,fincent,Painbrush,pointsensor,Point Sensor,missile,Tenta Missiles,https://stat.ink/api/v3/weapon
+hokusai,Octobrush,hokusai,Octobrush,kyubanbomb,Suction Bomb,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+hokusai_hue,Octobrush Nouveau,hokusai,Octobrush,jumpbeacon,Squid Beakon,amefurashi,Ink Storm,https://stat.ink/api/v3/weapon
+hokusai_sui,Cometz Octobrush,hokusai,Octobrush,robotbomb,Autobomb,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+order_brush_replica,Orderbrush Replica,hokusai,Octobrush,kyubanbomb,Suction Bomb,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+pablo,Inkbrush,pablo,Inkbrush,splashbomb,Splat Bomb,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+pablo_hue,Inkbrush Nouveau,pablo,Inkbrush,trap,Ink Mine,ultrahanko,Ultra Stamp,https://stat.ink/api/v3/weapon
+dentalwiper_mint,Mint Decavitator,dentalwiper_mint,Mint Decavitator,kyubanbomb,Suction Bomb,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+dentalwiper_sumi,Charcoal Decavitator,dentalwiper_mint,Mint Decavitator,splashshield,Splash Wall,jetpack,Inkjet,https://stat.ink/api/v3/weapon
+drivewiper,Splatana Wiper,drivewiper,Splatana Wiper,torpedo,Torpedo,ultrahanko,Ultra Stamp,https://stat.ink/api/v3/weapon
+drivewiper_deco,Splatana Wiper Deco,drivewiper,Splatana Wiper,jumpbeacon,Squid Beakon,missile,Tenta Missiles,https://stat.ink/api/v3/weapon
+drivewiper_rust,Splatana Wiper RUS-T,drivewiper,Splatana Wiper,curlingbomb,Curling Bomb,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+jimuwiper,Splatana Stamper,jimuwiper,Splatana Stamper,quickbomb,Burst Bomb,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+jimuwiper_fuu,Stickerz Splatana Stamper,jimuwiper,Splatana Stamper,robotbomb,Autobomb,nicedama,Booyah Bomb,https://stat.ink/api/v3/weapon
+jimuwiper_hue,Splatana Stamper Nouveau,jimuwiper,Splatana Stamper,poisonmist,Toxic Mist,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+order_wiper_replica,Order Splatana Replica,jimuwiper,Splatana Stamper,quickbomb,Burst Bomb,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+bamboo14mk1,Bamboozler 14 Mk I,bamboo14mk1,Bamboozler 14 Mk I,robotbomb,Autobomb,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+bamboo14mk2,Bamboozler 14 Mk II,bamboo14mk1,Bamboozler 14 Mk I,tansanbomb,Fizzy Bomb,decoy,Super Chump,https://stat.ink/api/v3/weapon
+liter4k,E-liter 4K,liter4k,E-liter 4K,trap,Ink Mine,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+liter4k_custom,Custom E-liter 4K,liter4k,E-liter 4K,jumpbeacon,Squid Beakon,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+liter4k_scope,E-liter 4K Scope,liter4k_scope,E-liter 4K Scope,trap,Ink Mine,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+liter4k_scope_custom,Custom E-liter 4K Scope,liter4k_scope,E-liter 4K Scope,jumpbeacon,Squid Beakon,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+order_charger_replica,Order Charger Replica,splatcharger,Splat Charger,splashbomb,Splat Bomb,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+rpen_5b,Snipewriter 5B,rpen_5h,Snipewriter 5H,splashshield,Splash Wall,amefurashi,Ink Storm,https://stat.ink/api/v3/weapon
+rpen_5h,Snipewriter 5H,rpen_5h,Snipewriter 5H,sprinkler,Sprinkler,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+soytuber,Goo Tuber,soytuber,Goo Tuber,torpedo,Torpedo,missile,Tenta Missiles,https://stat.ink/api/v3/weapon
+soytuber_custom,Custom Goo Tuber,soytuber,Goo Tuber,tansanbomb,Fizzy Bomb,ultrahanko,Ultra Stamp,https://stat.ink/api/v3/weapon
+splatcharger,Splat Charger,splatcharger,Splat Charger,splashbomb,Splat Bomb,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+splatcharger_collabo,Z+F Splat Charger,splatcharger,Splat Charger,splashshield,Splash Wall,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+splatcharger_frst,Splat Charger CAM-O,splatcharger,Splat Charger,sprinkler,Sprinkler,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+splatscope,Splatterscope,splatscope,Splatterscope,splashbomb,Splat Bomb,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+splatscope_collabo,Z+F Splatterscope,splatscope,Splatterscope,splashshield,Splash Wall,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+splatscope_frst,Splatterscope CAM-O,splatscope,Splatterscope,sprinkler,Sprinkler,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+squiclean_a,Classic Squiffer,squiclean_a,Classic Squiffer,pointsensor,Point Sensor,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+squiclean_b,New Squiffer,squiclean_a,Classic Squiffer,robotbomb,Autobomb,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+bucketslosher,Slosher,bucketslosher,Slosher,splashbomb,Splat Bomb,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+bucketslosher_deco,Slosher Deco,bucketslosher,Slosher,linemarker,Angle Shooter,shokuwander,Zipcaster,https://stat.ink/api/v3/weapon
+explosher,Explosher,explosher,Explosher,pointsensor,Point Sensor,amefurashi,Ink Storm,https://stat.ink/api/v3/weapon
+explosher_custom,Custom Explosher,explosher,Explosher,splashshield,Splash Wall,ultra_chakuchi,Triple Splashdown,https://stat.ink/api/v3/weapon
+furo,Bloblobber,furo,Bloblobber,sprinkler,Sprinkler,amefurashi,Ink Storm,https://stat.ink/api/v3/weapon
+furo_deco,Bloblobber Deco,furo,Bloblobber,linemarker,Angle Shooter,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+hissen,Tri-Slosher,hissen,Tri-Slosher,poisonmist,Toxic Mist,jetpack,Inkjet,https://stat.ink/api/v3/weapon
+hissen_ash,Tri-Slosher ASH-N,hissen,Tri-Slosher,splashbomb,Splat Bomb,suminagasheet,Splattercolor Screen,https://stat.ink/api/v3/weapon
+hissen_hue,Tri-Slosher Nouveau,hissen,Tri-Slosher,tansanbomb,Fizzy Bomb,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+moprin,Dread Wringer,moprin,Dread Wringer,kyubanbomb,Suction Bomb,sameride,Reefslider,https://stat.ink/api/v3/weapon
+moprin_d,Dread Wringer D,moprin,Dread Wringer,jumpbeacon,Squid Beakon,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+moprin_kaku,Hornz Dread Wringer,moprin,Dread Wringer,curlingbomb,Curling Bomb,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+order_slosher_replica,Order Slosher Replica,bucketslosher,Slosher,splashbomb,Splat Bomb,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+screwslosher,Sloshing Machine,screwslosher,Sloshing Machine,tansanbomb,Fizzy Bomb,nicedama,Booyah Bomb,https://stat.ink/api/v3/weapon
+screwslosher_neo,Sloshing Machine Neo,screwslosher,Sloshing Machine,pointsensor,Point Sensor,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+barrelspinner,Heavy Splatling,barrelspinner,Heavy Splatling,sprinkler,Sprinkler,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+barrelspinner_deco,Heavy Splatling Deco,barrelspinner,Heavy Splatling,pointsensor,Point Sensor,teioika,Kraken Royale,https://stat.ink/api/v3/weapon
+examiner,Heavy Edit Splatling,examiner,Heavy Edit Splatling,curlingbomb,Curling Bomb,energystand,Tacticooler,https://stat.ink/api/v3/weapon
+examiner_hue,Heavy Edit Splatling Nouveau,examiner,Heavy Edit Splatling,splashbomb,Splat Bomb,kanitank,Crab Tank,https://stat.ink/api/v3/weapon
+hydra,Hydra Splatling,hydra,Hydra Splatling,robotbomb,Autobomb,nicedama,Booyah Bomb,https://stat.ink/api/v3/weapon
+hydra_atsu,Torrentz Hydra Splatling,hydra,Hydra Splatling,sprinkler,Sprinkler,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+hydra_custom,Custom Hydra Splatling,hydra,Hydra Splatling,trap,Ink Mine,suminagasheet,Splattercolor Screen,https://stat.ink/api/v3/weapon
+kugelschreiber,Ballpoint Splatling,kugelschreiber,Ballpoint Splatling,tansanbomb,Fizzy Bomb,jetpack,Inkjet,https://stat.ink/api/v3/weapon
+kugelschreiber_hue,Ballpoint Splatling Nouveau,kugelschreiber,Ballpoint Splatling,trap,Ink Mine,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+nautilus47,Nautilus 47,nautilus47,Nautilus 47,pointsensor,Point Sensor,amefurashi,Ink Storm,https://stat.ink/api/v3/weapon
+nautilus79,Nautilus 79,nautilus47,Nautilus 47,kyubanbomb,Suction Bomb,ultra_chakuchi,Triple Splashdown,https://stat.ink/api/v3/weapon
+order_spinner_replica,Order Splatling Replica,barrelspinner,Heavy Splatling,sprinkler,Sprinkler,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+splatspinner,Mini Splatling,splatspinner,Mini Splatling,quickbomb,Burst Bomb,ultrahanko,Ultra Stamp,https://stat.ink/api/v3/weapon
+splatspinner_collabo,Zink Mini Splatling,splatspinner,Mini Splatling,poisonmist,Toxic Mist,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+splatspinner_pytn,Mini Splatling RTL-R,splatspinner,Mini Splatling,jumpbeacon,Squid Beakon,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+brella24mk1,Recycled Brella 24 Mk I,brella24mk1,Recycled Brella 24 Mk I,linemarker,Angle Shooter,greatbarrier,Big Bubbler,https://stat.ink/api/v3/weapon
+brella24mk2,Recycled Brella 24 Mk II,brella24mk1,Recycled Brella 24 Mk I,poisonmist,Toxic Mist,ultra_chakuchi,Triple Splashdown,https://stat.ink/api/v3/weapon
+campingshelter,Tenta Brella,campingshelter,Tenta Brella,jumpbeacon,Squid Beakon,kyuinki,Ink Vac,https://stat.ink/api/v3/weapon
+campingshelter_crem,Tenta Brella CRE-M,campingshelter,Tenta Brella,poisonmist,Toxic Mist,decoy,Super Chump,https://stat.ink/api/v3/weapon
+campingshelter_sorella,Tenta Sorella Brella,campingshelter,Tenta Brella,trap,Ink Mine,ultrashot,Trizooka,https://stat.ink/api/v3/weapon
+order_shelter_replica,Order Brella Replica,parashelter,Splat Brella,sprinkler,Sprinkler,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+parashelter,Splat Brella,parashelter,Splat Brella,sprinkler,Sprinkler,tripletornado,Triple Inkstrike,https://stat.ink/api/v3/weapon
+parashelter_sorella,Sorella Brella,parashelter,Splat Brella,robotbomb,Autobomb,jetpack,Inkjet,https://stat.ink/api/v3/weapon
+spygadget,Undercover Brella,spygadget,Undercover Brella,trap,Ink Mine,sameride,Reefslider,https://stat.ink/api/v3/weapon
+spygadget_ryo,Patternz Undercover Brella,spygadget,Undercover Brella,curlingbomb,Curling Bomb,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+spygadget_sorella,Undercover Sorella Brella,spygadget,Undercover Brella,torpedo,Torpedo,suminagasheet,Splattercolor Screen,https://stat.ink/api/v3/weapon
+furuido,Wellstring V,furuido,Wellstring V,robotbomb,Autobomb,ultrahanko,Ultra Stamp,https://stat.ink/api/v3/weapon
+furuido_custom,Custom Wellstring V,furuido,Wellstring V,pointsensor,Point Sensor,hopsonar,Wave Breaker,https://stat.ink/api/v3/weapon
+lact450,REEF-LUX 450,lact450,REEF-LUX 450,curlingbomb,Curling Bomb,missile,Tenta Missiles,https://stat.ink/api/v3/weapon
+lact450_deco,REEF-LUX 450 Deco,lact450,REEF-LUX 450,splashshield,Splash Wall,sameride,Reefslider,https://stat.ink/api/v3/weapon
+lact450_milk,REEF-LUX 450 MIL-K,lact450,REEF-LUX 450,torpedo,Torpedo,nicedama,Booyah Bomb,https://stat.ink/api/v3/weapon
+order_stringer_replica,Order Stringer Replica,tristringer,Tri-Stringer,poisonmist,Toxic Mist,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+tristringer,Tri-Stringer,tristringer,Tri-Stringer,poisonmist,Toxic Mist,megaphone51,Killer Wail 5.1,https://stat.ink/api/v3/weapon
+tristringer_collabo,Inkline Tri-Stringer,tristringer,Tri-Stringer,sprinkler,Sprinkler,decoy,Super Chump,https://stat.ink/api/v3/weapon
+tristringer_tou,Bulbz Tri-Stringer,tristringer,Tri-Stringer,linemarker,Angle Shooter,jetpack,Inkjet,https://stat.ink/api/v3/weapon

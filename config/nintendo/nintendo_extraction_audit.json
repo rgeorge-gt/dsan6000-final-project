@@ -1,0 +1,78 @@
+{
+  "2026_page": {
+    "file": "nintendo_current_2026.html",
+    "version_count": 7,
+    "weapon_rows": 211,
+    "multiplayer_review_candidates": 16,
+    "context_events": 33,
+    "unparsed_tables": 0,
+    "unparsed_table_header_examples": []
+  },
+  "2022_2025_page": {
+    "file": "nintendo_history_2022_2025.html",
+    "version_count": 37,
+    "weapon_rows": 549,
+    "multiplayer_review_candidates": 392,
+    "context_events": 774,
+    "unparsed_tables": 21,
+    "unparsed_table_header_examples": [
+      {
+        "table_header": [
+          "Weapon",
+          "Sub Weapon",
+          "Special Weapon"
+        ],
+        "context": "",
+        "game_version": "10.0.0"
+      },
+      {
+        "table_header": [
+          "Weapon",
+          "Sub Weapon",
+          "Special Weapon"
+        ],
+        "context": "",
+        "game_version": "10.0.0"
+      },
+      {
+        "table_header": [
+          "Weapon",
+          "Details"
+        ],
+        "context": "",
+        "game_version": "8.0.0"
+      },
+      {
+        "table_header": [
+          "Weapon",
+          "Sub Weapon",
+          "Special Weapon"
+        ],
+        "context": "",
+        "game_version": "8.0.0"
+      },
+      {
+        "table_header": [
+          "Stage",
+          "Change Details"
+        ],
+        "context": "",
+        "game_version": "8.0.0"
+      }
+    ]
+  },
+  "source_pages": [
+    "2026_page",
+    "2022_2025_page"
+  ],
+  "master_event_rows": 1661,
+  "covered_eda_version_count": 42,
+  "eda_version_count": 42,
+  "unverified_eda_versions": [],
+  "complete_historical_source_supplied": true,
+  "total_versions_in_nintendo_html": 44,
+  "weapon_adjustment_rows": 760,
+  "multiplayer_context_rows": 901,
+  "historical_versions_not_verified_from_supplied_HTML": 0,
+  "caution": "No claims of causal patch effects; volunteer battle uploads. Values not grouped when historical Nintendo notes are unavailable. Manual review required for direction hints and contextual events."
+}
